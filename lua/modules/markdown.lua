@@ -5,7 +5,7 @@ local u = require("utils")
 ---@return boolean|string returned false if not a list or marker of matching list if it a list
 local function is_list(line)
   local list_reg = {
-    "^%s*(%-%s%[.%]) ", -- "- [ ]"
+    "^%s*(%-%s%[.%]) ",  -- "- [ ]"
     "^%s*([%-%>%+%*]) ", -- "-", ">", "+", "*",
     "^%s*(%d+)%. ",
     "^%s*(%w)%. ",
@@ -97,7 +97,9 @@ local function surround(prefix, postfix, range, text)
   text[#text] = text[#text] .. postfix
 
   u.feedkeys("<Esc>")
-  vim.api.nvim_buf_set_text(0, sr, sc, er, ec, text)
+  vim.schedule(function()
+    vim.api.nvim_buf_set_text(0, sr, sc, er, ec, text)
+  end)
 end
 
 local function surround_link()
