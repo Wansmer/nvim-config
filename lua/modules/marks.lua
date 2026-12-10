@@ -7,7 +7,7 @@ M.ns_extmark = nil
 
 M.opts = {
   dim_mark_lines = true,
-  signcolumn = false,
+  signcolumn = true,
   labels = true,
   hl = {
     dim = "Comment",
