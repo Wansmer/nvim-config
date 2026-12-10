@@ -8,6 +8,7 @@ return {
     local map = vim.keymap.set
     map("n", "<leader>tp", "<Cmd>InspectTree<Cr>", { nowait = true })
     local ensure_installed = {
+      "astro",
       "bash",
       "c",
       "cpp",
