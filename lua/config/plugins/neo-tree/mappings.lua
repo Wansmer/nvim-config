@@ -34,7 +34,7 @@ local function copy_path_to_clipboard(mode)
   end
 end
 
-local function image_previes(state)
+local function image_previews(state)
   local width = state.window.width + 1
   local node = state.tree:get_node()
   u.show_image(node:get_id(), { col = width })
@@ -60,7 +60,7 @@ return {
     ["Y"] = copy_path_to_clipboard("full"),
     ["gY"] = copy_path_to_clipboard("rel_home"),
     ["gy"] = copy_path_to_clipboard("rel_cwd"),
-    ["K"] = image_previes,
+    ["K"] = image_previews,
     -- ["<space>"] = {
     --   "toggle_node",
     --   nowait = true, -- disable `nowait` if you have existing combos starting with this char that you want to use
