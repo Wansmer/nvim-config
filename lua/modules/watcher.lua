@@ -196,12 +196,12 @@ function Watcher.new(opts)
   opts = vim.tbl_deep_extend("force", {
     path = vim.uv.cwd(),
     uv_event_flags = { watch_entry = false, stat = false, recursive = true },
-    root_patterns = { ".git/" },
+    root_patterns = { ".git" }, -- if the path has a `.git/` for regular repo or `.git` file for git worktree, then start watching
     ignore_patterns = { "^%.git", "%.git/", "%~$", "4913$", "^node_modules", "^venv", "^env" },
     delay = 30,
   }, opts or {})
 
-  local stat = vim.uv.fs_stat(opts and opts.path or vim.uv.cwd()--[[@as string]])
+  local stat = vim.uv.fs_stat(opts and opts.path or vim.uv.cwd() --[[@as string]])
   if not stat then
     return
   end
