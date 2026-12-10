@@ -226,8 +226,10 @@ vim.api.nvim_create_autocmd("ModeChanged", {
   desc = "Change layout to English when entering command line",
   pattern = "*:c",
   callback = function()
-    if vim.fn.getcmdtype() == ":" then
-      u.layout.en()
+    if vim.fn.executable('im-select') == 1 then
+      if vim.fn.getcmdtype() == ":" then
+        u.layout.en()
+      end
     end
   end,
 })
