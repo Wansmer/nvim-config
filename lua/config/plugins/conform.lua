@@ -17,6 +17,7 @@ return {
       formatters_by_ft = {
         lua = { "stylua" },
         javascript = js_formatter,
+        astro = js_formatter,
         javascriptreact = js_formatter,
         typescript = js_formatter,
         typescriptreact = js_formatter,
@@ -24,6 +25,9 @@ return {
         vue = js_formatter,
         html = {
           -- "biome",
+          "prettier",
+        },
+        xml = {
           "prettier",
         },
         json = {
