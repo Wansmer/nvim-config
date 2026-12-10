@@ -1,10 +1,12 @@
+local DEV = true
+
 return {
   "Wansmer/clonewin.nvim",
-  enabled = false,
+  enabled = true,
   lazy = false,
-  dev = true,
+  dev = DEV,
   cond = not vim.g.vscode,
-  dir = "~/projects/code/personal/clonewin",
+  dir = DEV and "~/projects/code/clonewin.nvim/" or nil,
   config = function()
     require("clonewin.init").setup({
       mappings = {
