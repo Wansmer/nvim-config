@@ -1,7 +1,7 @@
 return {
   "saecki/live-rename.nvim",
-  dev = true,
-  dir = "~/projects/code/hub/live-rename.nvim",
+  dev = false,
+  -- dir = "~/projects/code/hub/live-rename.nvim",
   enabled = true,
   event = { "LspAttach" },
   config = function()

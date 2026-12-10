@@ -1,8 +1,8 @@
 return {
   -- "SCJangra/table-nvim",
   "Wansmer/table-nvim",
-  dir = "~/projects/code/personal/table-nvim",
-  dev = true,
+  -- dir = "~/projects/code/personal/table-nvim",
+  dev = false,
   ft = { "markdown", "ipynb" },
   config = function()
     require("table-nvim").setup({

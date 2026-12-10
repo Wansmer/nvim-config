@@ -3,8 +3,8 @@ return {
   {
     "Wansmer/nvim-dbee",
     lazy = false,
-    dir = "~/projects/code/personal/nvim-dbee",
-    dev = true,
+    -- dir = "~/projects/code/personal/nvim-dbee",
+    dev = false,
     dependencies = { "MunifTanjim/nui.nvim" },
     build = function()
       require("dbee").install()
