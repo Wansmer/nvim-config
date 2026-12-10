@@ -198,10 +198,10 @@ vim.api.nvim_create_autocmd("FileType", {
       surround("_", "_")
     end, { buffer = buffer })
 
-    map("n", "<C-i>", function()
-      select_word()
-      surround("_", "_")
-    end, { buffer = buffer })
+    -- map("n", "<C-i>", function()
+    --   select_word()
+    --   surround("_", "_")
+    -- end, { buffer = buffer })
 
     map("x", "<C-k>", surround_link, { buffer = buffer })
 
