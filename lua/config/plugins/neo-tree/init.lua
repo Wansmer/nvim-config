@@ -150,19 +150,6 @@ return {
       end,
     })
 
-    vim.api.nvim_create_autocmd("FileType", {
-      desc = "Remove statuscolumn for NeoTree window",
-      pattern = "neo-tree",
-      callback = function()
-        vim.schedule(function()
-          local winid = vim.api.nvim_get_current_win()
-          if vim.wo[winid] ~= "" then
-            vim.wo[winid].statuscolumn = ""
-          end
-        end)
-      end,
-    })
-
     vim.api.nvim_create_autocmd("User", {
       desc = "Close NeoTree on exit before session is saved",
       pattern = "PersistenceSavePre",
