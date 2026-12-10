@@ -1,7 +1,7 @@
 --{{ Detect yaml.ansible
 local function is_ansible_root()
   local ansible_root = { "ansible.cfg", ".ansible-lint.yml", "inventory.ini", "inventory.yml" }
-  return vim.fs.root(vim.uv.cwd()--[[@as string]], ansible_root)
+  return vim.fs.root(vim.uv.cwd() --[[@as string]], ansible_root)
 end
 
 local function match_pattern(path)
@@ -27,6 +27,15 @@ vim.filetype.add({
 vim.filetype.add({
   pattern = {
     [".*%.env%..*"] = "sh",
+  },
+})
+--}}
+
+
+--{{ associate mdx with md
+vim.filetype.add({
+  extension = {
+    mdx = "markdown",
   },
 })
 --}}
