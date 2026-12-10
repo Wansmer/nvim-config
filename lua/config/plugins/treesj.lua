@@ -3,7 +3,7 @@ local DEV = false
 return {
   "Wansmer/treesj",
   enabled = true,
-  dir = DEV and "~/projects/code/personal/treesj" or nil,
+  dir = DEV and "~/projects/code/treesj" or nil,
   dev = DEV,
   keys = { "<Leader>m", "<Leader>M", "<leader>s", "<leader>j" },
   dependencies = { "nvim-treesitter/nvim-treesitter" },
