@@ -23,6 +23,7 @@ PREF = {
     -- List of servers to run
     -- Also applies to `ensure_installed` in `mason-lspconfig`
     active_servers = filter_clients({
+      astro = true,
       vimls = false,
       csharp_ls = false,
       prismals = true,
@@ -46,9 +47,9 @@ PREF = {
       marksman = true,
       rust_analyzer = false,
       sqlls = false,
-      sqls = true,
+      sqls = false,
       clangd = false,
-      gopls = true,
+      gopls = false,
       ansiblels = false,
       basedpyright = true,
       pyright = false,
