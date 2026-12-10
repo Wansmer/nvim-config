@@ -115,6 +115,8 @@ return {
     ["-"] = "navigate_up",
     ["."] = "toggle_hidden",
     ["/"] = false,
+    ['F'] = 'fuzzy_finder',
+    ['f'] = 'filter_as_you_type',
 
     -- Default filesystem mappings
     -- ['H'] = 'toggle_hidden',
