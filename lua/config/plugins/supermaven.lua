@@ -1,6 +1,7 @@
 return {
   "supermaven-inc/supermaven-nvim",
   enabled = true,
+  cond = false,
   event = "BufReadPre",
   config = function()
     require("supermaven-nvim").setup({
