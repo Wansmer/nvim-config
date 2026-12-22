@@ -3,6 +3,7 @@ return {
   dev = false,
   -- dir = "~/projects/code/hub/live-rename.nvim",
   enabled = true,
+  cond = false,
   event = { "LspAttach" },
   config = function()
     require("live-rename").setup({
